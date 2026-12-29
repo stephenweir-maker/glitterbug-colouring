@@ -1,0 +1,37 @@
+{
+ "id": "./",
+ "name": "Glitterbug Colouring",
+ "short_name": "Glitterbug",
+ "description": "A colouring book with pencils, crayons, markers and glitter pens. Works offline.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "background_color": "#ffc92b",
+ "theme_color": "#ffc92b",
+ "categories": [
+  "kids",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

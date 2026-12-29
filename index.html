@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Glitterbug Colouring</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Glitterbug">
+<meta name="theme-color" content="#ffc92b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<main id="home" class="screen">
+  <header>
+    <svg id="bug" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#3b1a4a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M38 22Q32 8 22 10M62 22Q68 8 78 10"/><path fill="#3b1a4a" d="M28 38Q28 18 50 18T72 38Z"/><path fill="#ff3d7f" d="M50 32C22 32 12 52 14 68S34 94 50 94 84 84 86 68 78 32 50 32Z"/><path d="M50 33V93"/></g><g fill="#fff"><path d="M32 50l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM68 50l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM39 74l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM61 74l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="42" cy="26" r="3"/><circle cx="58" cy="26" r="3"/></g></svg>
+    <h1>Glitterbug</h1>
+    <button id="bSound" class="round" aria-label="Sound on or off"></button>
+    <button id="bGallery" class="pill"></button>
+  </header>
+  <div id="cats"></div>
+</main>
+
+<main id="picker" class="screen" hidden>
+  <header>
+    <button id="bPickBack" class="round" aria-label="Back"></button>
+    <h1 id="pickTitle"></h1>
+  </header>
+  <p id="pickNote" hidden></p>
+  <div id="sheets"></div>
+  <input id="file" type="file" accept="image/*" hidden>
+</main>
+
+<main id="studio" class="screen" hidden>
+  <div id="paper">
+    <canvas id="paint"></canvas><canvas id="live"></canvas><canvas id="line"></canvas><canvas id="twinkle"></canvas>
+  </div>
+  <div id="tray" aria-label="Colours"></div>
+  <nav id="bar">
+    <button id="bMenu" class="round" aria-label="Menu" aria-expanded="false"></button>
+    <div class="fly">
+      <button id="bHome" class="round free" aria-label="Back to the pages"></button>
+      <button id="bUndo" class="round" aria-label="Undo"></button>
+      <button id="bClear" class="round free" aria-label="Start again"></button>
+      <button id="bLines" class="round free" aria-label="Stay inside the lines"></button>
+      <button id="bSave" class="round free" aria-label="Save picture to this device" hidden></button>
+      <button id="bLock" class="round" aria-label="Lock"></button>
+    </div>
+  </nav>
+  <nav id="pens">
+    <button id="bPen" class="round" aria-label="Change pen" aria-expanded="false"></button>
+    <div class="fly"><div id="tools" role="group" aria-label="Choose what to colour with"></div><span id="sizes" role="group" aria-label="Tip size"></span></div>
+  </nav>
+</main>
+
+<div id="veil" hidden><section id="card" role="dialog" aria-modal="true"></section></div>
+<div id="toast" role="status"></div>
+
+<script src="pages.js"></script>
+<script src="utensils.js"></script>
+<script src="brush.js"></script>
+<script src="app.js"></script>
+<script src="offline.js"></script>
+</body>
+</html>
